@@ -1,0 +1,27 @@
+{
+  "name": "allergen-label-generator",
+  "version": "1.0.0",
+  "description": "Backend service to process recipes and identify allergens from ingredients",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "test": "node src/test.js"
+  },
+  "keywords": [
+    "allergen",
+    "food",
+    "recipes",
+    "excel",
+    "open-food-facts"
+  ],
+  "author": "Divyansh Jaiswal <divyanshjais8@gmail.com> (https://www.linkedin.com/in/divyanshjaiswal/)",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "xlsx": "^0.18.5",
+    "multer": "^1.4.5-lts.1",
+    "p-limit": "^5.0.0"
+  }
+}
